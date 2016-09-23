@@ -14,5 +14,9 @@ The goal of this project is to create an android application which is useful for
 * To provide common shopping list for all the members in a group.
 * To test the application before deploying in order to uncover bugs.
 
+## PROJECT PLAN
+
+## FIRST INCREMENT REPORT
+
 
 
