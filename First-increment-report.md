@@ -11,8 +11,17 @@ The goal of this project is to create an android application which is useful for
 ### Objectives
 * To reduce the cost of buying items by smart spending feature.
 * To track and manage shared expenses.
-* To provide common shopping list for all the members in a group.
+* To provide a common shopping list for all the members in a group.
 * To test the application before deploying in order to uncover bugs.
+
+### Specific Features
+* Smart spending feature - which finds a match for the required product with required quantity. 
+* Shopping list ­ which contains things that need to be purchased in the near future.
+* Expense Manager ­ to manage bills and shared expenses among roommates.
+* Common forum for sharing the product to be bought (quantities specified by the hosting group).
+
+### Significance
+Smart spending and sharing will definitely change the way people spend for buying grocery items and manage their expenses. There may exist many applications which offer a subset of similar features, but this application provides a simplified way of performing these tasks in a single user interactive application by making things easier.
 
 ## PROJECT PLAN
 
