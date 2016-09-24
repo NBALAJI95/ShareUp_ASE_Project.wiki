@@ -32,5 +32,28 @@ Smart spending and sharing will definitely change the way people spend for buyin
 Walmart API, Supermarket API,
 
 ### Detailed Design Of Features(using tools)
-Mashup
+## Wireframes
+
 <img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Login_Wireframe.png" height=400/>
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Register_Wireframe.png" height=400/>
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Home_Wireframe.png" height=400/>
+
+## UML Diagrams
+
+### Class Diagram
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Share%20Up%20class%20diagram.png" height=700/>
+
+### Sequence Diagram
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/share%20up%20sequence%20diagram%20(1).png" height=700/>
+
+## UseCase
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/UseCase.jpg" height=700/>
+
+## Architecture
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Architecture%20diagram.jpg" height=700/>
