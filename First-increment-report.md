@@ -152,7 +152,9 @@ Walmart API, Supermarket API,
 ·         Nikitha Kona – 25%
 
 
-# BIBLIOGRAPHY
+## BIBLIOGRAPHY
+
+
 * http://ionic.io/developers
 * http://creately.com/
 * https://mockingbot.com/
