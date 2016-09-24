@@ -25,6 +25,31 @@ Smart spending and sharing will definitely change the way people spend for buyin
 
 ## PROJECT PLAN
 
+### Issues
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/issues.png" height=400/>
+
+### Timeliness
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/Timeliness.png" height=400/>
+
+### Tasks
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/Task%20resp.png" height=400/>
+
+### Members
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/Members.png" height=400/>
+
+### BurnDown Chart
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/BurnDown.png" height=400/>
+
+### Board
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Project-Plan/Board.png" height=400/>
+
+
 ## FIRST INCREMENT REPORT
 
 ### Existing Services/REST API
