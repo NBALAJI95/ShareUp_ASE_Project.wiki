@@ -136,11 +136,12 @@ Walmart API, Supermarket API,
 
 ·         Shopping list
 
- 
-### Contribution:
 
 <img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/PROJECT%20MANAGEMENT.png" height=400/>
 
+
+### Contribution:
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/CONTRIBUTION.png" height=400>
 
 ·         Balaji Natarajan – 25%
 
@@ -151,3 +152,8 @@ Walmart API, Supermarket API,
 ·         Nikitha Kona – 25%
 
 
+# BIBLIOGRAPHY
+http://ionic.io/developers
+http://creately.com/
+https://mockingbot.com/
+http://www.supermarketapi.com/Default.aspx
