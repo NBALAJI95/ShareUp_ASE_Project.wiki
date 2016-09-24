@@ -27,5 +27,10 @@ Smart spending and sharing will definitely change the way people spend for buyin
 
 ## FIRST INCREMENT REPORT
 
+## Existing Services/REST API
 
+Walmart API, Supermarket API,
 
+## Detailed Design Of Features(using tools)
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Login_Wireframe.png" height=400/>
