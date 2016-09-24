@@ -60,6 +60,10 @@ Walmart API, Supermarket API,
 
 ## Testing
 
+### Unit Testing
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Unit_Testing.png" height=400/>
+
 ##Implementation(using Android/Angular.js/Bootstrap)
 
 ## Webpage Screenshots
@@ -97,4 +101,28 @@ Walmart API, Supermarket API,
 ### Grocery List
 
 <img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/android/Grocery%20List.png" height=400/>
+
+## Project Management
+
+### Work Completed
+·         Design and Architecture of the Application
+
+·         Login, Registration and home page using ionic framework
+
+·         Shopping list
+
+ 
+### Contribution:
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/PROJECT%20MANAGEMENT.png" height=400/>
+
+
+·         Balaji Natarajan – 25%
+
+·         Bharath Kumar A – 25%
+
+·         Sibi Chakravarthy Ramesh – 25%
+
+·         Nikitha Kona – 25%
+
 
