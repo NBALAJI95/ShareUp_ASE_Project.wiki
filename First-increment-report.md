@@ -153,7 +153,7 @@ Walmart API, Supermarket API,
 
 
 # BIBLIOGRAPHY
-http://ionic.io/developers
-http://creately.com/
-https://mockingbot.com/
-http://www.supermarketapi.com/Default.aspx
+* http://ionic.io/developers
+* http://creately.com/
+* https://mockingbot.com/
+* http://www.supermarketapi.com/Default.aspx
