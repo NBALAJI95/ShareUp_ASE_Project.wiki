@@ -78,8 +78,23 @@ Walmart API, Supermarket API,
 
 ### Grocery List
 
-<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Grocery%20List.png" height=/400>
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Grocery%20List.png" height=400/>
 
 ## Android Screenshots
 
+### Login Page
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/android/Login%20Page.png" height=400/>
+
+### Register Page
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/android/Register.png" height=400/>
+
+### Home Page
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/android/Home%20Page.png" height=400/>
+
+### Grocery List
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/android/Grocery%20List.png" height=400/>
 
