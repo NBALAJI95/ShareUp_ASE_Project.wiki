@@ -50,10 +50,36 @@ Walmart API, Supermarket API,
 
 <img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/share%20up%20sequence%20diagram%20(1).png" height=700/>
 
-## UseCase
+### UseCase
 
 <img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/UseCase.jpg" height=700/>
 
-## Architecture
+### Architecture
 
 <img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/Architecture%20diagram.jpg" height=700/>
+
+## Testing
+
+##Implementation(using Android/Angular.js/Bootstrap)
+
+## Webpage Screenshots
+
+### Login Page
+
+<img src = "https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Login%20Page.png" height=400/>
+
+### Register Page
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Register.png" height=400/>
+
+### Home Page
+
+<img src ="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Home%20Page.png" height=400/>
+
+### Grocery List
+
+<img src="https://github.com/NBALAJI95/ShareUp_ASE_Project/blob/master/Documentation/windows/Grocery%20List.png" height=/400>
+
+## Android Screenshots
+
+
